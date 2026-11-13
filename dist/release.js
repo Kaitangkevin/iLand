@@ -1,10 +1,10 @@
 window.ORBI_RELEASE = {
-  "version": "1.2",
-  "build": 3,
+  "version": "1.2.1",
+  "build": 4,
   "minimumOS": "26.6",
   "size": "5.1 MB",
-  "bytes": 5332517,
-  "sha256": "4a941e2c5748e74bbd6db090d84eaa83376a5eb619691b969e1013215ae6ff3e",
-  "published": "2026-11-02",
+  "bytes": 5360191,
+  "sha256": "de66347cb66f06156e869e0e699c10f4d49b5b493aa155567db4e52ac97782df",
+  "published": "2026-11-12",
   "downloadPage": "https://kaitangkevin.github.io/Orbi/download/"
 };
