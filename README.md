@@ -1,15 +1,15 @@
 <div align="center">
-  <a href="https://kaitangkevin.github.io/Orbi/"><img src="dist/assets/iland-icon.png" width="100" height="100" alt="iLand app icon"></a>
+  <a href="https://kaitangkevin.github.io/iLand/"><img src="dist/assets/iland-icon.png" width="100" height="100" alt="iLand app icon"></a>
   <h1>iLand</h1>
   <p><strong>Small space. More possibilities.</strong></p>
   <p>Music, calendar, focus and tasks.<br>One overview at the top of your Mac.</p>
   <p>Designed & created by <strong>PaJii</strong>.</p>
-  <p><a href="https://kaitangkevin.github.io/Orbi/">Explore the website</a> · <a href="https://kaitangkevin.github.io/Orbi/download/">Download iLand</a> · <a href="https://kaitangkevin.github.io/Orbi/about/">About</a></p>
+  <p><a href="https://kaitangkevin.github.io/iLand/">Explore the website</a> · <a href="https://kaitangkevin.github.io/iLand/download/">Download iLand</a> · <a href="https://kaitangkevin.github.io/iLand/about/">About</a></p>
 </div>
 
 > **Now available · iLand 2.0** · Build 5<br>
 > Orbi is now iLand. Open the new four-in-one Overview, swipe through dates, start a focus session and check off tasks without leaving your current app.<br>
-> [Discover the release →](https://kaitangkevin.github.io/Orbi/download/#whats-new) · [Get the latest version →](https://kaitangkevin.github.io/Orbi/download/)
+> [Discover the release →](https://kaitangkevin.github.io/iLand/download/#whats-new) · [Get the latest version →](https://kaitangkevin.github.io/iLand/download/)
 
 ## Meet iLand
 
@@ -17,9 +17,9 @@ iLand, formerly Orbi, is a native macOS app that turns the space around your not
 
 A floating navigation bar switches between tools. When a smaller panel opens under your pointer, it stays open long enough for you to move back in. You can adjust opening and closing speeds, pin the island or use Reduce Motion.
 
-[Explore iLand on the official website →](https://kaitangkevin.github.io/Orbi/)
+[Explore iLand on the official website →](https://kaitangkevin.github.io/iLand/)
 
-[![iLand website: product overview and interactive workspace preview](docs/screenshots/website-overview.jpg)](https://kaitangkevin.github.io/Orbi/)
+[![iLand website: product overview and interactive workspace preview](docs/screenshots/website-overview.jpg)](https://kaitangkevin.github.io/iLand/)
 
 *The official website, featuring an interactive preview with sample music, calendar events, and clipboard content. The preview does not access visitors’ personal data.*
 
@@ -94,7 +94,7 @@ iLand puts access information in one place, with request, refresh, verification,
 | Clipboard | Clipboard status and controls explain how copied text is used. |
 | Start at login | Login startup status is available alongside the relevant controls. |
 
-Some entries describe availability or verification rather than a separate macOS permission prompt. Review [the website’s permission guide](https://kaitangkevin.github.io/Orbi/download/#permissions) for setup details.
+Some entries describe availability or verification rather than a separate macOS permission prompt. Review [the website’s permission guide](https://kaitangkevin.github.io/iLand/download/#permissions) for setup details.
 
 ## Updates inside the app
 
@@ -110,45 +110,45 @@ The website is both a product introduction and a place to try iLand’s interact
 
 | Page or experience | What you will find |
 |---|---|
-| [Overview](https://kaitangkevin.github.io/Orbi/) | The product story, feature descriptions, and an interactive notch workspace. |
+| [Overview](https://kaitangkevin.github.io/iLand/) | The product story, feature descriptions, and an interactive notch workspace. |
 | Interactive workspace | Standby, music, charging, and low-battery previews; sample playback controls, track switching, and clipboard interactions. |
 | Settings preview | Workspace, battery, permissions, and update sections. Module switches change the webpage demonstration. |
-| [Download](https://kaitangkevin.github.io/Orbi/download/) | The current installer, compatibility information, package details, and checksum. |
-| [Installation](https://kaitangkevin.github.io/Orbi/download/#install) | A step-by-step guide to installing and opening iLand. |
-| [Permissions](https://kaitangkevin.github.io/Orbi/download/#permissions) | An explanation of feature access and setup. |
-| [Release notes](https://kaitangkevin.github.io/Orbi/download/#whats-new) | Detailed information about the latest release. |
-| [FAQ](https://kaitangkevin.github.io/Orbi/download/#faq) | Answers about installation, playback detection, privacy, and updates. |
-| [About](https://kaitangkevin.github.io/Orbi/about/) | iLand and its creator, PaJii. |
+| [Download](https://kaitangkevin.github.io/iLand/download/) | The current installer, compatibility information, package details, and checksum. |
+| [Installation](https://kaitangkevin.github.io/iLand/download/#install) | A step-by-step guide to installing and opening iLand. |
+| [Permissions](https://kaitangkevin.github.io/iLand/download/#permissions) | An explanation of feature access and setup. |
+| [Release notes](https://kaitangkevin.github.io/iLand/download/#whats-new) | Detailed information about the latest release. |
+| [FAQ](https://kaitangkevin.github.io/iLand/download/#faq) | Answers about installation, playback detection, privacy, and updates. |
+| [About](https://kaitangkevin.github.io/iLand/about/) | iLand and its creator, PaJii. |
 
 The website supports English and Simplified Chinese, adapts to desktop and mobile screens, and includes DailyLaunch and MacNative listings. All interactive demonstrations use sample content and affect only the webpage.
 
 <details>
 <summary><strong>See the download page screenshot</strong></summary>
 
-[![iLand website showing the 2.0 download and first-launch notice](docs/screenshots/website-download.jpg)](https://kaitangkevin.github.io/Orbi/download/)
+[![iLand website showing the 2.0 download and first-launch notice](docs/screenshots/website-download.jpg)](https://kaitangkevin.github.io/iLand/download/)
 
 </details>
 
 ## Get started
 
-**[Download iLand from the official website →](https://kaitangkevin.github.io/Orbi/download/)**
+**[Download iLand from the official website →](https://kaitangkevin.github.io/iLand/download/)**
 
 | Requirement | Details |
 |---|---|
 | Operating system | macOS 26.6 or later |
 | Mac architecture | Universal app for Apple silicon and Intel |
-| Installer | iLand-2.0.dmg · 4.0 MB · [SHA-256](https://kaitangkevin.github.io/Orbi/downloads/iLand-2.0.sha256) |
+| Installer | iLand-2.0.dmg · 4.0 MB · [SHA-256](https://kaitangkevin.github.io/iLand/downloads/iLand-2.0.sha256) |
 | App languages | English and Simplified Chinese, with a system-language option |
 
 1. Download the DMG from the website. Compare its checksum with the published SHA-256 before opening.
 2. Quit Orbi or iLand, open the disk image, drag **iLand** into **Applications** and eject the image.
 3. Open iLand and review the feature and permission settings you want to use.
 
-This website build uses an ad hoc signature. It has no Developer ID signature or Apple notarization, so macOS may block first launch. Only proceed if you trust the source. See the [installation guide](https://kaitangkevin.github.io/Orbi/download/#install) and [Apple’s security guidance](https://support.apple.com/en-us/102445).
+This website build uses an ad hoc signature. It has no Developer ID signature or Apple notarization, so macOS may block first launch. Only proceed if you trust the source. See the [installation guide](https://kaitangkevin.github.io/iLand/download/#install) and [Apple’s security guidance](https://support.apple.com/en-us/102445).
 
 ## Questions and feedback
 
-Visit the [FAQ](https://kaitangkevin.github.io/Orbi/download/#faq) for help with installation, permissions, music detection, clipboard behavior, and updates. When reporting an issue, include your macOS version and the steps that produced it. Avoid sharing private calendar entries, clipboard text, or other personal information.
+Visit the [FAQ](https://kaitangkevin.github.io/iLand/download/#faq) for help with installation, permissions, music detection, clipboard behavior, and updates. When reporting an issue, include your macOS version and the steps that produced it. Avoid sharing private calendar entries, clipboard text, or other personal information.
 
 ## About this repository
 
@@ -160,7 +160,7 @@ Downloads and user-facing documentation link to the official website. The native
 
 iLand is designed and created by **PaJii**, with a focus on making everyday tools feel close, clear, and natural on the Mac.
 
-[Meet iLand and PaJii →](https://kaitangkevin.github.io/Orbi/about/)
+[Meet iLand and PaJii →](https://kaitangkevin.github.io/iLand/about/)
 
 **© 2026 PaJii · iLand. All rights reserved.**
 

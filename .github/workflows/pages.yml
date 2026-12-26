@@ -1,4 +1,4 @@
-name: Deploy Orbi website
+name: Deploy iLand website
 on:
   push:
     branches: [main]

@@ -6,5 +6,5 @@ window.ORBI_RELEASE = {
   "bytes": 3972643,
   "sha256": "c8e27c47d9199864afc094e28a38ae8a7b495754645477765170452adac70abb",
   "published": "2026-12-26",
-  "downloadPage": "https://kaitangkevin.github.io/Orbi/download/"
+  "downloadPage": "https://kaitangkevin.github.io/iLand/download/"
 };
