@@ -29,3 +29,5 @@
   line-height: 1.55;
 }
 .first-launch li + li { margin-top: 6px; }
+
+.iland-overview{display:block;width:100%;max-width:1080px;height:auto;margin:42px auto 0;filter:drop-shadow(0 14px 18px rgb(0 0 0 / .12))}
