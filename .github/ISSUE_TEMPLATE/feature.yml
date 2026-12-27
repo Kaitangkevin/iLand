@@ -1,0 +1,16 @@
+name: Feature idea / 功能建议
+description: Suggest a change to iLand / 分享你希望改进的体验
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: What are you trying to do? / 使用场景
+      description: Please omit personal information. 请勿填写私人信息。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would help? / 你希望怎样改进？
+    validations:
+      required: true

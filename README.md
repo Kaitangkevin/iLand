@@ -1,11 +1,18 @@
 <div align="center">
   <a href="https://kaitangkevin.github.io/iLand/"><img src="dist/assets/iland-icon.png" width="100" height="100" alt="iLand app icon"></a>
   <h1>iLand</h1>
-  <p><strong>Small space. More possibilities.</strong></p>
+  <p><strong>Your MacBook notch, now a workspace.</strong></p>
+  <p><a href="README.zh-CN.md">简体中文</a> · <a href="https://kaitangkevin.github.io/iLand/#tour">Watch the 20-second tour</a> · <a href="https://github.com/Kaitangkevin/iLand/issues">Feedback</a></p>
   <p>Music, calendar, focus and tasks.<br>One overview at the top of your Mac.</p>
   <p>Designed & created by <strong>PaJii</strong>.</p>
   <p><a href="https://kaitangkevin.github.io/iLand/">Explore the website</a> · <a href="https://kaitangkevin.github.io/iLand/download/">Download iLand</a> · <a href="https://kaitangkevin.github.io/iLand/about/">About</a></p>
 </div>
+
+[![Watch iLand in action on the website](dist/assets/iland-tour.jpg)](https://kaitangkevin.github.io/iLand/#tour)
+
+**macOS 26.6+ · Apple silicon and Intel · 4.0 MB**
+
+This build is ad hoc signed and unnotarized. [Read the first-launch guide](https://kaitangkevin.github.io/iLand/download/#install) before installing.
 
 > **Now available · iLand 2.0** · Build 5<br>
 > Orbi is now iLand. Open the new four-in-one Overview, swipe through dates, start a focus session and check off tasks without leaving your current app.<br>
@@ -148,7 +155,7 @@ This website build uses an ad hoc signature. It has no Developer ID signature or
 
 ## Questions and feedback
 
-Visit the [FAQ](https://kaitangkevin.github.io/iLand/download/#faq) for help with installation, permissions, music detection, clipboard behavior, and updates. When reporting an issue, include your macOS version and the steps that produced it. Avoid sharing private calendar entries, clipboard text, or other personal information.
+Visit the [FAQ](https://kaitangkevin.github.io/iLand/download/#faq) for help with installation, permissions, music detection, clipboard behavior, and updates. [Report an issue](https://github.com/Kaitangkevin/iLand/issues/new/choose). When reporting an issue, include your macOS version and the steps that produced it. Avoid sharing private calendar entries, clipboard text, or other personal information.
 
 ## About this repository
 

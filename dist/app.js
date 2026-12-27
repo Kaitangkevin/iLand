@@ -1,12 +1,19 @@
 const RELEASE = window.ORBI_RELEASE || {version:'2.0',build:5,minimumOS:'26.6',size:'',sha256:''};
-let lang;try{lang=localStorage.getItem('orbi-language')||'en'}catch{lang='en'}
+const requested = new URLSearchParams(location.search).get('lang');
+let lang = /^zh/i.test(navigator.language) ? 'zh' : 'en';
+try {
+  const saved = localStorage.getItem('orbi-language');
+  if (['zh','en'].includes(saved)) lang = saved;
+} catch {}
+if (['zh','en'].includes(requested)) lang = requested;
+const siteTitle = document.title;
 const page=location.pathname.includes('/download')?'download':location.pathname.includes('/about')?'about':'product';
 const tr=(en,zh)=>lang==='zh'?zh:en;
 const navLink=(key,url,label)=>`<a href="${url}" ${page===key?'aria-current="page"':''}>${label}</a>`;
 function render(){
   if(window.demoCleanup)window.demoCleanup();
   document.documentElement.lang=lang==='zh'?'zh-CN':'en';
-  document.title=`iLand 2.0 — ${tr('Your notch, reimagined.','重新想象你的刘海。')}`;
+  document.title = tr(siteTitle, {product:'iLand 2.0 · MacBook 刘海工作台',download:'下载与安装 iLand 2.0',about:'关于 iLand 和 PaJii'}[page]);
   document.querySelector('#app').innerHTML=`
     <a class="skip-link" href="#main">${tr('Skip to content','跳至内容')}</a>
     <header><nav class="nav" aria-label="${tr('Main navigation','主导航')}">
@@ -20,8 +27,19 @@ function render(){
       <nav><h2>${tr('Explore','探索')}</h2><a href="/">${tr('Overview','产品介绍')}</a><a href="/download/">${tr('Download iLand 2.0','下载 iLand 2.0')}</a><a href="/about/">${tr('About PaJii','关于 PaJii')}</a></nav>
       <nav><h2>${tr('Get started','开始使用')}</h2><a href="/download/#install">${tr('Installation','安装指南')}</a><a href="/download/#permissions">${tr('Permissions','权限说明')}</a><a href="/download/#whats-new">${tr('What’s new in 2.0','2.0 更新内容')}</a></nav>
       <div><h2>${tr('Made for your Mac','为 Mac 而作')}</h2><p>macOS ${RELEASE.minimumOS}+<br>Apple silicon · Intel<br>${tr('English · 简体中文','简体中文 · English')}</p></div>
-    </div><div class="footer-bottom"><span>© 2026 PaJii · iLand</span><span>${tr('Independent. Native. Yours.','独立创作，原生体验。')}</span><a href="#">${tr('Back to top','回到顶部')} ↑</a></div></footer>`;
-  document.querySelector('#language').onclick=()=>{lang=lang==='zh'?'en':'zh';try{localStorage.setItem('orbi-language',lang)}catch{}render()};
+    </div><div class="footer-bottom"><span>© 2026 PaJii · iLand</span><span>${tr('Independent. Native. Yours.','独立创作，原生体验。')}</span><a href="https://github.com/Kaitangkevin/iLand/issues">${tr('Report an issue','问题反馈')} ↗</a><a href="#">${tr('Back to top','回到顶部')} ↑</a></div></footer>`;
+  document.querySelectorAll('#app a').forEach(link => {
+    const url = new URL(link.href);
+    if (url.origin === location.origin && /\/$/.test(url.pathname) && !link.getAttribute('href').startsWith('#')) {
+      url.searchParams.set('lang',lang);
+      link.href = url.href;
+    }
+  });
+  document.querySelector('#language').onclick=()=>{lang=lang==='zh'?'en':'zh';try{localStorage.setItem('orbi-language',lang)}catch{}
+    const url = new URL(location.href);
+    url.searchParams.set('lang',lang);
+    history.replaceState(null,'',url);
+    render()};
   if(page==='product')setupProduct();
 }
 render();
