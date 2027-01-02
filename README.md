@@ -10,12 +10,12 @@
 
 [![Watch iLand in action on the website](dist/assets/iland-tour.jpg)](https://kaitangkevin.github.io/iLand/#tour)
 
-**macOS 26.6+ · Apple silicon and Intel · 4.0 MB**
+**macOS 26.6+ · Apple silicon and Intel · 4.3 MB**
 
 This build is ad hoc signed and unnotarized. [Read the first-launch guide](https://kaitangkevin.github.io/iLand/download/#install) before installing.
 
-> **Now available · iLand 2.0** · Build 5<br>
-> Orbi is now iLand. Open the new four-in-one Overview, swipe through dates, start a focus session and check off tasks without leaving your current app.<br>
+> **Now available · iLand 2.0.1** · Build 6<br>
+> Overview cards now line up, moving down after a page switch closes the island, and Settings previews the new layout.<br>
 > [Discover the release →](https://kaitangkevin.github.io/iLand/download/#whats-new) · [Get the latest version →](https://kaitangkevin.github.io/iLand/download/)
 
 ## Meet iLand
@@ -32,7 +32,7 @@ A floating navigation bar switches between tools. When a smaller panel opens und
 
 ## A workspace within reach
 
-![iLand 2.0 Overview with sample music, calendar, focus timer and tasks](dist/assets/iland-overview.png)
+![iLand 2.0.1 Overview with sample music, calendar, focus timer and tasks](dist/assets/iland-overview.png)
 
 ### Music, without losing your place
 
@@ -109,7 +109,7 @@ Use **Settings → Software Update** or the menu-bar update action to check for 
 
 Update archives are verified with Sparkle Ed25519 signatures. This update verification is separate from Apple Developer ID signing and notarization.
 
-**Coming from Orbi?** Download 2.0 manually from the website. The app has been renamed, and the in-app update feed is separate from this website release. Quit Orbi before opening iLand. Both versions share an app identifier, so keep your old copy until you have confirmed your settings and reviewed permissions.
+**Already have iLand?** Choose Settings → Software Update → Check for Updates. Save temporary files and clipboard items before restarting. For manual installation, quit Orbi and iLand first, then drag iLand into Applications and choose Replace.
 
 ## Explore the website
 
@@ -144,7 +144,7 @@ The website supports English and Simplified Chinese, adapts to desktop and mobil
 |---|---|
 | Operating system | macOS 26.6 or later |
 | Mac architecture | Universal app for Apple silicon and Intel |
-| Installer | iLand-2.0.dmg · 4.0 MB · [SHA-256](https://kaitangkevin.github.io/iLand/downloads/iLand-2.0.sha256) |
+| Installer | iLand-2.0.1.dmg · 4.3 MB · [SHA-256](https://kaitangkevin.github.io/iLand/downloads/iLand-2.0.1.sha256) |
 | App languages | English and Simplified Chinese, with a system-language option |
 
 1. Download the DMG from the website. Compare its checksum with the published SHA-256 before opening.
@@ -169,6 +169,6 @@ iLand is designed and created by **PaJii**, with a focus on making everyday tool
 
 [Meet iLand and PaJii →](https://kaitangkevin.github.io/iLand/about/)
 
-**© 2026 PaJii · iLand. All rights reserved.**
+**© 2027 PaJii · iLand. All rights reserved.**
 
 iLand is an independent application and is not affiliated with Apple. Apple, Mac, macOS, and Apple Music are trademarks used to describe platform compatibility and integration.

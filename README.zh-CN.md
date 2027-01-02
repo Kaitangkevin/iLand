@@ -1,11 +1,15 @@
 <div align="center">
   <img src="dist/assets/iland-icon.png" width="96" alt="iLand">
-  <h1>iLand 2.0</h1>
+  <h1>iLand 2.0.1</h1>
   <p>让 MacBook 的刘海成为你的工作台。</p>
   <p><a href="https://kaitangkevin.github.io/iLand/?lang=zh">中文官网</a> · <a href="https://kaitangkevin.github.io/iLand/download/?lang=zh">下载与安装</a> · <a href="https://github.com/Kaitangkevin/iLand/issues/new/choose">反馈问题</a> · <a href="README.md">English</a></p>
 </div>
 
 [![点击观看 20 秒演示，使用示例日程和待办](dist/assets/iland-tour.jpg)](https://kaitangkevin.github.io/iLand/?lang=zh#tour)
+
+## 2.0.1 更新
+
+总览卡片等高，切页后直接下移鼠标即可自动收起，设置支持卡片与标签预览。已安装用户请在「设置 → 软件更新」点「检查更新」。重启前请保存文件托盘和剪贴板中需要的内容。
 
 ## 第一次使用
 
@@ -18,11 +22,11 @@ iLand 原名 Orbi。将鼠标移到屏幕顶部中央，展开总览。音乐、
 
 ## 下载与安装
 
-**iLand 2.0 · Build 5 · 4.0 MB**，适用于 macOS 26.6 及以上，支持 Apple 芯片和 Intel。界面支持简体中文和英语。
+**iLand 2.0.1 · Build 6 · 4.3 MB**，适用于 macOS 26.6 及以上，支持 Apple 芯片和 Intel。界面支持简体中文和英语。
 
 本版采用临时签名，未经 Apple 公证。macOS 可能阻止首次打开。请先确认来源可信，遇到提示时查看[首次打开说明](https://kaitangkevin.github.io/iLand/download/?lang=zh#install)和 [Apple 指南](https://support.apple.com/zh-cn/102445)。
 
-1. 从[官网下载](https://kaitangkevin.github.io/iLand/download/?lang=zh)磁盘映像。可在终端运行 `shasum -a 256 ~/Downloads/iLand-2.0.dmg`，对照[公布的校验值](https://kaitangkevin.github.io/iLand/downloads/iLand-2.0.sha256)。结果不一致时请勿打开。
+1. 从[官网下载](https://kaitangkevin.github.io/iLand/download/?lang=zh)磁盘映像。可在终端运行 `shasum -a 256 ~/Downloads/iLand-2.0.1.dmg`，对照[公布的校验值](https://kaitangkevin.github.io/iLand/downloads/iLand-2.0.1.sha256)。结果不一致时请勿打开。
 2. 退出正在运行的 Orbi 或 iLand。打开 DMG，将 iLand 拖入「应用程序」，复制完成后推出磁盘映像。
 3. 打开 iLand，按需开启功能。[权限说明](https://kaitangkevin.github.io/iLand/download/?lang=zh#permissions) · [常见问题](https://kaitangkevin.github.io/iLand/download/?lang=zh#faq) · [版本更新](https://kaitangkevin.github.io/iLand/download/?lang=zh#whats-new)
 
@@ -32,4 +36,4 @@ iLand 原名 Orbi。将鼠标移到屏幕顶部中央，展开总览。音乐、
 
 本仓库提供官网、文档、应用安装包和更新信息。原生应用源码未公开。
 
-由 [PaJii](https://kaitangkevin.github.io/iLand/about/?lang=zh) 独立设计开发。© 2026 PaJii · iLand
+由 [PaJii](https://kaitangkevin.github.io/iLand/about/?lang=zh) 独立设计开发。© 2027 PaJii · iLand
